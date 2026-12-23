@@ -6,6 +6,48 @@ Una skill per Claude che produce un **cruscotto quotidiano del rischio di disord
 
 > È un ausilio di ragionamento, non intelligence formale. La scala è qualitativa e le previsioni a 1-3 mesi hanno un alto tasso di errore.
 
+## ▶ Avvio rapido (italiano)
+
+**Claude Code**
+
+1. Installa la skill:
+   ```bash
+   git clone https://github.com/igorboano/cruscotto-osint.git ~/.claude/skills/cruscotto-osint
+   ```
+2. Apri una **nuova sessione** di Claude Code.
+3. Scrivi: **configura il cruscotto**
+4. Rispondi alle domande (lingua, paese, email, archivio, revisore). Claude scrive `config.yaml` nella cartella di lavoro.
+
+**App Claude**
+
+1. Scarica lo zip della skill e caricalo come skill, se il tuo piano lo permette. La cartella dentro lo zip deve chiamarsi `cruscotto-osint`.
+2. Scrivi: **configura il cruscotto**
+3. Rispondi alle domande come sopra.
+
+Per la configurazione non serve Python. Serve solo per grafici ed email, vedi sotto.
+
+## ▶ Quick start (English)
+
+**Claude Code**
+
+1. Install the skill:
+   ```bash
+   git clone https://github.com/igorboano/cruscotto-osint.git ~/.claude/skills/cruscotto-osint
+   ```
+2. Open a **new session** in Claude Code.
+3. Type: **configura il cruscotto** (Italian trigger phrase)
+4. Answer the setup questions (language, country, email, archive, reviewer). Claude writes `config.yaml` in the working folder.
+
+**Claude app**
+
+1. Download the skill zip and upload it as a skill, if your plan allows it. The folder inside the zip must be named `cruscotto-osint`.
+2. Type: **configura il cruscotto** (the trigger phrase is in Italian)
+3. Answer the setup questions as above.
+
+Setup does not need Python. Python 3 with matplotlib is only needed for charts and email generation.
+
+*Documentation is in Italian; the trigger phrase is Italian. The setup asks its questions in Italian.*
+
 ## Cosa fa
 
 - **8 canali** con posizione 0-100, confidenza e tendenza, più un **canale 9** di segnali deboli. Nel profilo Italia: carburante, categorie-detonatore, clima sociale, migrazione, politica, Russia/Ucraina, Medio Oriente, energia.
