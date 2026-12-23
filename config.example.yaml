@@ -1,0 +1,29 @@
+# Configurazione del cruscotto OSINT
+# Copia questo file in config.yaml e compilalo, oppure lascia che lo faccia la
+# configurazione guidata ("configura il cruscotto").
+# config.yaml contiene dati personali: NON pubblicarlo (è escluso dal .gitignore).
+
+lingua_report: "it"
+profilo: "profilo-italia"          # file in references/ (senza .md)
+area_locale: ""                    # città o area per le antenne locali (facoltativa)
+fuso_orario: "Europe/Rome"
+
+email:
+  destinatario: ""                 # indirizzo che riceve i report
+  oggetto: "Cruscotto rischio {data}"
+
+archivio:
+  tipo: "google_drive"             # "google_drive" oppure "cartella_locale"
+  id_documento_log: ""             # Drive: ID del documento log
+  id_cartella_storico: ""          # Drive: ID della cartella storico
+  percorso_locale: ""              # cartella_locale: es. ~/CruscottoOSINT
+
+revisore:
+  modello: "opus"                  # "opus" oppure "sonnet"
+
+grafici:
+  canali_sensibili: [7, 8]         # i due canali del grafico mensile
+
+automazione:
+  attiva: false
+  orario: "08:50"                  # ora locale della rilevazione giornaliera

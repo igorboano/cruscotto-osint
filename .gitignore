@@ -1,0 +1,11 @@
+# Dati personali e output: non pubblicare
+config.yaml
+*.local.yaml
+log-rilevazioni*
+storico/
+out/
+*.png
+email.html
+report*.json
+__pycache__/
+.DS_Store
