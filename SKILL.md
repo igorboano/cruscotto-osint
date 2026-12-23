@@ -1,6 +1,7 @@
 ---
 name: cruscotto-osint
-description: Cruscotto OSINT del rischio disordini/conflitti per un paese (profilo di esempio: Italia). Usare quando l'utente chiede "analisi mondiale", "cruscotto", "rilevazione", una valutazione geopolitica con verifica multi-fonte, oppure vuole configurare, riconfigurare o automatizzare il cruscotto. Metodo v7: etichette per affermazione (FATTO / DICHIARATO DA / NON CONFERMATO), parte opposta prima di alzare un punteggio, 3 affermazioni più fragili, revisore indipendente, lettura diretta di fonti non occidentali via feed RSS, report HTML con grafici.
+description: >-
+  Cruscotto OSINT del rischio disordini/conflitti per un paese (profilo di esempio: Italia). Usare quando l'utente chiede "analisi mondiale", "cruscotto", "rilevazione", una valutazione geopolitica con verifica multi-fonte, oppure vuole configurare, riconfigurare o automatizzare il cruscotto. Metodo v7: etichette per affermazione (FATTO / DICHIARATO DA / NON CONFERMATO), parte opposta prima di alzare un punteggio, 3 affermazioni più fragili, revisore indipendente, lettura diretta di fonti non occidentali via feed RSS, report HTML con grafici.
 ---
 
 # Cruscotto OSINT — metodo v7
