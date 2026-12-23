@@ -24,6 +24,8 @@ Una skill per Claude che produce un **cruscotto quotidiano del rischio di disord
 2. Scrivi: **configura il cruscotto**
 3. Rispondi alle domande come sopra.
 
+Frasi che avviano la configurazione, in italiano o in inglese: **configura il cruscotto** · **configure the dashboard** · **set up the dashboard**. La conversazione segue la lingua che usi.
+
 Per la configurazione non serve Python. Serve solo per grafici ed email, vedi sotto.
 
 ## ▶ Quick start (English)
@@ -35,18 +37,18 @@ Per la configurazione non serve Python. Serve solo per grafici ed email, vedi so
    git clone https://github.com/igorboano/cruscotto-osint.git ~/.claude/skills/cruscotto-osint
    ```
 2. Open a **new session** in Claude Code.
-3. Type: **configura il cruscotto** (Italian trigger phrase)
+3. Type either trigger phrase: **configure the dashboard** or **configura il cruscotto**
 4. Answer the setup questions (language, country, email, archive, reviewer). Claude writes `config.yaml` in the working folder.
 
 **Claude app**
 
 1. Download the skill zip and upload it as a skill, if your plan allows it. The folder inside the zip must be named `cruscotto-osint`.
-2. Type: **configura il cruscotto** (the trigger phrase is in Italian)
+2. Type either trigger phrase: **configure the dashboard** or **configura il cruscotto**
 3. Answer the setup questions as above.
 
 Setup does not need Python. Python 3 with matplotlib is only needed for charts and email generation.
 
-*Documentation is in Italian; the trigger phrase is Italian. The setup asks its questions in Italian.*
+*Both trigger phrases work. The setup follows the language you write in. The methodology documents are in Italian.*
 
 ## Cosa fa
 

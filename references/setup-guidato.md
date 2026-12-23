@@ -6,6 +6,7 @@ Tre modalità:
 - **Controllo all'avvio**: all'inizio di ogni rilevazione, se `config.yaml` esiste.
 
 Regole valide per tutte:
+- Lingua: fai le domande nella lingua in cui scrive l'utente (italiano o inglese). La scelta "lingua del report" in `config.yaml` (`lingua_report`: `it` o `en`) è separata: il report segue quella scelta, non la lingua della chat. I file di metodo sono in italiano; traducili al volo.
 - Primo avvio: i dati di base (lingua, paese, fuso, email, archivio, revisore) si chiedono in un solo messaggio, come indicato in `SKILL.md` §0; con il sì dell'utente scrivi `config.yaml`. I passi successivi si fanno uno alla volta.
 - Un passo alla volta. Chiedi, aspetta la risposta, conferma, poi passa al successivo. Se hai uno strumento di domande a scelta multipla, usalo per le scelte chiuse.
 - Non creare file, documenti, email o attività programmate senza un sì esplicito dell'utente per QUEL passo.
