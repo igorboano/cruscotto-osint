@@ -2,6 +2,8 @@
 # Copia questo file in config.yaml e compilalo, oppure lascia che lo faccia la
 # configurazione guidata ("configura il cruscotto").
 # config.yaml contiene dati personali: NON pubblicarlo (è escluso dal .gitignore).
+# Nell'app Claude salvalo su Google Drive come file di testo "cruscotto-osint-config"
+# (la cartella della skill è di sola lettura); in Claude Code come config.yaml.
 
 lingua_report: "it"
 profilo: "profilo-italia"          # file in references/ (senza .md)

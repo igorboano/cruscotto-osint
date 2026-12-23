@@ -41,7 +41,10 @@ Verifica che un connettore email (es. Gmail) sia collegato. Se sì, proponi un'e
 Prova ogni feed di `references/fonti-e-feed.md` e mostra una tabella Fonte | Stato (✅/⚠️/❌) | Orario della copia | Nota. Se un feed fallisce, aggiorna lo stato nella tabella e avvisa l'utente; non cercare di aggirare i blocchi. Spiega in una riga che i risultati dipendono dall'ambiente da cui si legge.
 
 ### Passo 6 — Riepilogo e salvataggio
-Mostra il `config.yaml` compilato (struttura in `config.example.yaml`), segnalando i campi ancora vuoti. Salvalo solo dopo il sì. Ricorda che non va pubblicato.
+Mostra il `config.yaml` compilato (struttura in `config.example.yaml`), segnalando i campi ancora vuoti. Salvalo solo dopo il sì, in questa posizione:
+- **app Claude con Google Drive**: un file di testo intitolato `cruscotto-osint-config` nella cartella del cruscotto su Drive (la cartella della skill è di sola lettura). Mantieni privato il file: non condividerlo;
+- **Claude Code o cartella locale**: `config.yaml` nella cartella di lavoro.
+Ricorda che non va pubblicato.
 
 ### Passo 7 — Prima rilevazione di prova
 Proponi di eseguirne subito una completa. Avvisa che richiede tempo e un consumo di crediti significativo (decine di ricerche, letture dirette, revisore). Se l'utente preferisce, proponi una versione ridotta dichiarata come tale.
@@ -80,3 +83,5 @@ Verifiche rapide, senza chiedere nulla se tutto è a posto:
 Se qualcosa non va:
 - **Con l'utente presente**: spiega il problema in una riga e proponi di sistemare SOLO quella voce (riconfigurazione parziale).
 - **In una rilevazione automatica senza nessuno davanti**: fai tutto ciò che si può fare senza la parte mancante (es. salva il report in un file se l'email non funziona) e segnala il problema nella notifica o nel report. Non riconfigurare da solo.
+
+Se l'utente ha già una skill precedente che risponde alle stesse richieste (es. una versione personale del metodo), segnalalo: due skill con le stesse parole chiave si contendono la richiesta. Suggerisci di disattivarne una nelle impostazioni delle skill.

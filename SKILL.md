@@ -12,8 +12,11 @@ Sistema di monitoraggio qualitativo del rischio di disordini e conflitti rilevan
 
 ## 0. Prima di tutto: la configurazione
 
-1. Cerca il file `config.yaml` (nella cartella della skill, nella cartella di lavoro dell'utente, o dove l'utente indica).
-2. **Se non esiste** → non fare una rilevazione. Apri subito la configurazione iniziale, nella lingua dell'utente (se scrive in inglese, fai le domande in inglese): in **un solo messaggio** chiedi i dati di base: lingua del report, paese (default Italia), fuso orario (default Europe/Rome), email di destinazione, archivio (Google Drive oppure cartella locale, con il percorso), revisore (opus o sonnet). Quando l'utente risponde, riepiloga i dati e chiedi un sì per scrivere `config.yaml` nella cartella di lavoro. Con il sì, scrivi il file e conferma il percorso. Il resto (connettori, test delle fonti, automazione) segue `references/setup-guidato.md`, un passo alla volta e solo su richiesta.
+1. Cerca la configurazione, in quest'ordine:
+   - se è disponibile un connettore Google Drive: un file intitolato `cruscotto-osint-config` (è la posizione consigliata nell'app Claude, dove la cartella della skill è di sola lettura);
+   - un file `config.yaml` nella cartella di lavoro dell'utente o nella cartella della skill (Claude Code);
+   - dove l'utente indica.
+2. **Se non esiste** → non fare una rilevazione. Apri subito la configurazione iniziale, nella lingua dell'utente (se scrive in inglese, fai le domande in inglese): in **un solo messaggio** chiedi i dati di base: lingua del report, paese (default Italia), fuso orario (default Europe/Rome), email di destinazione, archivio (Google Drive oppure cartella locale, con il percorso), revisore (opus o sonnet). Quando l'utente risponde, riepiloga i dati e chiedi un sì per salvare la configurazione. Con il sì, salvala nella posizione indicata in `references/setup-guidato.md` e conferma dove l'hai salvata. Il resto (connettori, test delle fonti, automazione) segue `references/setup-guidato.md`, un passo alla volta e solo su richiesta.
 3. **Se l'utente chiede di cambiare qualcosa** ("cambia l'email", "aggiungi un canale", "passa al profilo X") → segui la sezione "Riconfigurazione parziale" di `references/setup-guidato.md`.
 4. **Se esiste** → esegui il controllo rapido (sezione "Controllo all'avvio" di `references/setup-guidato.md`), poi la rilevazione.
 
