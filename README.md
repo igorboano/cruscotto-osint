@@ -22,7 +22,7 @@ Una skill per Claude che produce un **cruscotto quotidiano del rischio di disord
 
 1. Scarica lo zip della skill e caricalo come skill, se il tuo piano lo permette. La cartella dentro lo zip deve chiamarsi `cruscotto-osint`.
 2. Scrivi: **configura il cruscotto**
-3. Rispondi alle domande come sopra.
+3. Rispondi alle domande come sopra. La configurazione viene salvata su Google Drive, nel file `cruscotto-osint-config` (serve il connettore Google Drive).
 
 Frasi che avviano la configurazione, in italiano o in inglese: **configura il cruscotto** · **configure the dashboard** · **set up the dashboard**. La conversazione segue la lingua che usi.
 
@@ -44,7 +44,7 @@ Per la configurazione non serve Python. Serve solo per grafici ed email, vedi so
 
 1. Download the skill zip and upload it as a skill, if your plan allows it. The folder inside the zip must be named `cruscotto-osint`.
 2. Type either trigger phrase: **configure the dashboard** or **configura il cruscotto**
-3. Answer the setup questions as above.
+3. Answer the setup questions as above. The configuration is saved on Google Drive, in the file `cruscotto-osint-config` (the Google Drive connector is required).
 
 Setup does not need Python. Python 3 with matplotlib is only needed for charts and email generation.
 
@@ -76,11 +76,11 @@ Setup does not need Python. Python 3 with matplotlib is only needed for charts a
 
 ## Configurazione guidata
 
-Al primo avvio la skill non trova `config.yaml` e ti guida in 8 passi: lingua e paese, archivio (Drive o cartella locale), email, test delle fonti, salvataggio della configurazione, prima rilevazione di prova, automazione facoltativa. Ogni azione (creare documenti, inviare un'email di prova, programmare la rilevazione) avviene solo con il tuo sì.
+Al primo avvio la skill non trova la configurazione (il file `cruscotto-osint-config` su Drive, oppure `config.yaml` in Claude Code) e ti guida in 8 passi: lingua e paese, archivio (Drive o cartella locale), email, test delle fonti, salvataggio della configurazione, prima rilevazione di prova, automazione facoltativa. Ogni azione (creare documenti, inviare un'email di prova, programmare la rilevazione) avviene solo con il tuo sì.
 
 In seguito puoi cambiare una singola voce ("cambia l'email", "aggiungi un canale", "passa al profilo Francia") senza rifare tutto.
 
-I tuoi dati personali stanno solo in `config.yaml`, che il `.gitignore` esclude dal repository. **Non pubblicarlo.**
+I tuoi dati personali stanno solo nella configurazione: `config.yaml` in Claude Code, il file `cruscotto-osint-config` su Drive nell'app Claude. Il `.gitignore` esclude `config.yaml` dal repository. **Non pubblicarlo.**
 
 ## Uso
 
