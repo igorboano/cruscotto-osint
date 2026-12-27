@@ -26,7 +26,7 @@ Simmetria per interessi economici, non politici.
 - Antenne deboli: sindacalismo di base; cronaca di piazza e preavvisi in prefettura; contenuti virali di protesta citati dagli articoli; gig economy e riders.
 
 ## Canale 4 — Migrazione
-- Dati sbarchi e accoglienza: cruscotto statistico giornaliero del Ministero dell'Interno
+- Dati sbarchi e accoglienza: cruscotto statistico giornaliero del Ministero dell'Interno (leggere il PDF più recente: vedi `fonti-e-feed.md`)
 - Detonatore veloce e imprevedibile: episodi-scintilla ad alta carica simbolica.
 - Antenne deboli: ONG e agenzie ONU (dispersi, naufragi, condizioni nei centri); cronache locali delle isole e delle coste di sbarco; stampa anti-immigrazione locale (amplifica episodi singoli).
 
@@ -74,7 +74,7 @@ Vedi `metodo.md`. Per l'Italia includere: CSIRT Italia, protezione civile, Mar N
 
 ---
 
-## Ricerche obbligatorie (minimo 32)
+## Ricerche obbligatorie (minimo 33)
 
 Canale 1: (1) prezzo benzina diesel Italia oggi MIMIT Osservaprezzi · (2) Codacons caro vita carburante consumatori · (3, antenna) distributori chiusura protesta Sud Italia cronaca locale
 Canale 2: (4) fermo autotrasporto protesta camionisti Italia · (5) Coldiretti CIA agricoltori protesta trattori · (6, antenna) autotrasportatori Sicilia Calabria Campania fermo regionale
@@ -82,6 +82,6 @@ Canale 3: (7) scioperi manifestazioni Italia settimana · (8) USB Cobas protesta
 Canale 4: (10) Viminale sbarchi migranti dati · (11, antenna) ONG UNHCR naufragi dispersi Lampedusa
 Canale 5: (12) governo Italia politica cronaca oggi · (13) European Commission EU policy latest · (14, antenna) sondaggi fiducia governo SWG Demopolis
 Canale 6: (15, A1) Ukrinform Ministry of Defence front · (16, A2) Ukrainska Pravda criticism morale · (17, B1) TASS RIA Novosti military operation · (18, B2) Meduza dissent economy emigration · (19, C) ISW Russian offensive campaign assessment · (20, D) Al Jazeera Russia Ukraine latest
-Canale 7: (21, USA) CENTCOM Iran Hormuz · (22, Iran) PressTV IRGC Hormuz · (23, Israele) Haaretz Israel Iran security · (24, Golfo) Al Arabiya Arab News Saudi oil · (25, prezzo) Brent crude price today · (26, antenna) Iran International protests executions
+Canale 7: (21, USA) CENTCOM Iran Hormuz · (22, Iran) PressTV IRGC Hormuz · (23, Israele) Haaretz Israel Iran security · (24, Golfo) Al Arabiya Arab News Saudi oil · (25, prezzo) Brent crude price today · (26, antenna) Iran International protests executions · (33, rivendicazioni) Houthi Saree statement claim Saudi Arabia Red Sea latest
 Canale 8: (27) TTF gas price Europe storage · (28) ARERA bollette gas famiglie · (29, antenna) previsioni meteo inverno Europa ECMWF
 Canale 9: (30) ACLED Crisis Group conflict alerts · (31) cyber attack Europe critical infrastructure ENISA CSIRT · (32) China Taiwan India Turkey Black Sea NATO latest

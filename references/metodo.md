@@ -24,6 +24,8 @@ Si distingue sempre il dato INTRADAY dal dato di CHIUSURA (prezzi) e la DATA del
 
 Prima di alzare un canale (o di abbassarlo di 2 o più punti) si cerca esplicitamente cosa dice la parte opposta sull'affermazione specifica che motiva il cambio. Se non viene trovata: si scrive "parte opposta non raggiunta" e la confidenza del canale non può essere ALTA.
 
+RIVENDICAZIONI: per ogni attacco con vittime si cerca anche che cosa ha dichiarato il presunto autore (rivendicazione, smentita o silenzio), prima di scrivere "nessuna rivendicazione trovata". Una rivendicazione di altri attacchi nello stesso luogo o giorno NON è la rivendicazione di quell'evento: si riportano entrambe le cose e si dice se il legame è provato.
+
 ## REGOLA v7-3 — Le 3 affermazioni più fragili
 
 Ogni report contiene una sezione fissa, prima del riepilogo: "Le 3 affermazioni più fragili di oggi". Per ciascuna: cosa la regge (fonte primaria, tipo di prova), cosa la smentirebbe, quanto pesa sul punteggio.

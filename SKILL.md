@@ -31,8 +31,8 @@ Sistema di monitoraggio qualitativo del rischio di disordini e conflitti rilevan
 ## 2. Raccolta (nell'ordine)
 
 1. **Feed RSS** (`references/fonti-e-feed.md`): leggili con lo strumento di lettura web, chiedendo i titoli delle ultime 24-36 ore con data/ora. Annota l'orario della copia. Scarta le copie più vecchie di 48 ore.
-2. **Ricerche** del profilo (minimo quelle elencate, es. 32 per l'Italia). Per i canali di conflitto cerca PRIMA le fonti non occidentali, poi quelle occidentali: la narrativa occidentale non è il frame, è il contrappeso. Scarta gli articoli dell'anno precedente.
-3. **Letture dirette**: almeno 1 articolo intero delle ultime 48 ore per ciascuna fonte elencata in `references/fonti-e-feed.md` (sezione "Letture dirette"). URL presi dai feed o dalle ricerche.
+2. **Ricerche** del profilo (minimo quelle elencate, es. 33 per l'Italia). Per i canali di conflitto cerca PRIMA le fonti non occidentali, poi quelle occidentali: la narrativa occidentale non è il frame, è il contrappeso. Scarta gli articoli dell'anno precedente.
+3. **Letture dirette**: almeno 1 articolo intero delle ultime 48 ore per ciascuna fonte elencata in `references/fonti-e-feed.md` (sezione "Letture dirette"). URL presi dai feed o dalle ricerche. Se l'ambiente ha una shell, segui anche la sezione "Lettura dal terminale" dello stesso file.
 4. Fonti bloccate (robots, paywall): **non aggirarle**. Dichiarale nella checklist con il motivo.
 
 Se non c'è tempo o spazio per la raccolta completa, dichiaralo in testa al report: mai presentare un'analisi parziale come completa.
@@ -46,7 +46,7 @@ Ogni affermazione che sposta un punteggio, diventa trigger o data sentinella si 
 
 Distingui sempre intraday da chiusura (prezzi) e data dell'evento da data della notizia.
 
-Prima di alzare un canale, o di abbassarlo di 2+ punti, cerca esplicitamente la posizione della parte opposta. Se non la trovi: "parte opposta non raggiunta" e la confidenza non può essere ALTA. La politica estera USA è variabile obbligatoria in ogni valutazione di sicurezza europea.
+Prima di alzare un canale, o di abbassarlo di 2+ punti, cerca esplicitamente la posizione della parte opposta. Per gli attacchi con vittime cerca anche l'eventuale rivendicazione del presunto autore (v7-2). Se non la trovi: "parte opposta non raggiunta" e la confidenza non può essere ALTA. La politica estera USA è variabile obbligatoria in ogni valutazione di sicurezza europea.
 
 ## 4. Stesura
 

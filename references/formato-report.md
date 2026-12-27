@@ -58,9 +58,9 @@ Oggetto: `Cruscotto rischio [data]`. Corpo HTML generato da `scripts/email_html.
   ],
   "riepilogo": "**Sotto pressione:** … **Trigger 24-72 ore:** …",
   "sentinelle": ["**24/12:** …"],
-  "checklist": ["c.1 ✅ … ⚠️ …", "FEED RSS: 7/9 …", "LETTURE DIRETTE: …"],
-  "stato": ["LOG: confermato", "STORICO: confermato", "RICERCHE COMPLETATE: 32/32",
-            "FEED RSS: 7/9", "LETTURE DIRETTE: 6/8", "FONTI NON RAGGIUNTE: …",
+  "checklist": ["c.1 ✅ … ⚠️ …", "FEED RSS: 8/10 …", "LETTURE DIRETTE: …"],
+  "stato": ["LOG: confermato", "STORICO: confermato", "RICERCHE COMPLETATE: 33/33",
+            "FEED RSS: 8/10", "LETTURE DIRETTE: 6/8", "FONTI NON RAGGIUNTE: …",
             "REVISORE: modello opus · token · strumenti · secondi · correzioni"]
 }
 ```
