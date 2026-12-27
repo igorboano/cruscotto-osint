@@ -69,4 +69,12 @@ Marcatori nel testo: `[FATTO]` (verde), `[DICHIARATO DA chi]` (arancio), `[NON C
 
 Allegati: `grafico_canali.png` e `grafico_mese.png` come immagini inline, in quest'ordine (`cid:att0`, `cid:att1`). Se il connettore email non supporta immagini inline, allegali normalmente e imposta `"grafici": false` nel JSON.
 
+### Parole che bloccano l'invio
+
+Alcuni filtri di privacy (per esempio un plugin che protegge l'indirizzo dell'account) bloccano l'invio se nel corpo trovano parole che sembrano l'identità di un client, vicino all'indirizzo del destinatario. Nel cruscotto il caso tipico è la sigla di due lettere dell'Ucraina seguita da due punti (es. "Stato maggiore" + sigla + ":"): il filtro la legge come un identificativo di client.
+
+- Scrivi sempre "Ucraina" o "ucraino" per esteso, anche nelle etichette (`[DICHIARATO DA Stato maggiore ucraino]`). Le forme con trattino come "RU-UA" seguite da uno spazio non creano problemi.
+- `scripts/email_html.py` sostituisce comunque la sigla seguita da ":" o "=" e segnala su stderr altri schemi sospetti (user agent, `identity=`, `mailto=`, intestazioni tipo "From:"): riformulali prima di inviare.
+- Se l'invio viene bloccato lo stesso, non cercare di aggirare il filtro: crea una bozza senza destinatario (senza allegati) e segnalalo all'utente.
+
 Colori: fasce VERDE `#e8f5ea`, GIALLO `#fdf5dc`, ROSSO `#fde6dc`, NERO `#f3dada`; barre e composito `#257de0`; canali sensibili `#f47230` e `#00b894`; etichette FATTO `#0aac23`, DICHIARATO `#f2a600`, NON CONFERMATO `#dc3c3d`.

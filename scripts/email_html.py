@@ -11,6 +11,12 @@ e **testo** diventa grassetto. Tutto il resto viene sanificato (niente HTML grez
 I grafici si inseriscono come <img src="cid:att0"> e <img src="cid:att1">:
 allegali come immagini inline, nello stesso ordine.
 
+Prima di scrivere il file, lo script sistema le parole che alcuni filtri di
+privacy scambiano per identificativi di client (vedi references/formato-report.md,
+"Parole che bloccano l'invio"): la sigla di due lettere dell'Ucraina seguita da
+":" o "=" viene scritta per esteso. Gli altri casi sospetti vengono solo
+segnalati su stderr, perché vanno riformulati a mano.
+
 Uso:
     python3 email_html.py --dati report.json --out email.html
 """
@@ -134,15 +140,41 @@ def costruisci(d):
             + "".join(blocchi) + "</table></body></html>")
 
 
+# Sigla dell'Ucraina (due lettere, parola intera) seguita da ":" o "=":
+# un filtro di privacy la legge come identificativo di client e blocca l'invio.
+SIGLA_UCRAINA = re.compile(r"(?<![A-Za-z])UA(\s*[:=])", re.IGNORECASE)
+
+# Altri schemi che lo stesso tipo di filtro considera identità di un client:
+# vanno riformulati a mano, lo script si limita a segnalarli.
+SOSPETTI = re.compile(
+    r"user[-_ ]?agent|identity=|--identity|set_identity|mailto=|sec\.gov|edgar|"
+    r"(^|[^a-z])from *:", re.IGNORECASE)
+
+
+def ripulisci(html_testo):
+    """Scrive per esteso la sigla dell'Ucraina e restituisce (html, avvisi)."""
+    pulito = SIGLA_UCRAINA.sub(lambda m: "Ucraina" + m.group(1), html_testo)
+    avvisi = []
+    for n, r in enumerate(pulito.splitlines(), 1):
+        m = SOSPETTI.search(r)
+        if m:
+            avvisi.append(f"riga {n}: '{m.group(0).strip()}' potrebbe bloccare l'invio: riformula")
+    return pulito, avvisi
+
+
 def main():
+    import sys
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--dati", required=True, help="file JSON con i contenuti del report")
     p.add_argument("--out", default="email.html")
     a = p.parse_args()
     with open(a.dati, encoding="utf-8") as f:
         dati = json.load(f)
+    pulito, avvisi = ripulisci(costruisci(dati))
     with open(a.out, "w", encoding="utf-8") as f:
-        f.write(costruisci(dati))
+        f.write(pulito)
+    for v in avvisi:
+        print("ATTENZIONE " + v, file=sys.stderr)
     print(a.out)
 
 
