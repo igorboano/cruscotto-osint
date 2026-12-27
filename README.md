@@ -115,4 +115,6 @@ Lo stato dei feed e delle fonti bloccate (robots, paywall, limiti di frequenza) 
 
 ## Licenza
 
-MIT — vedi `LICENSE`.
+[PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) — vedi `LICENSE`.
+
+Uso, modifica e condivisione sono gratuiti per scopi non commerciali; l'uso commerciale non è consentito. Il codice è pubblico, ma questa non è una licenza open source in senso stretto. Le versioni pubblicate in precedenza con licenza MIT restano utilizzabili secondo quella licenza.
