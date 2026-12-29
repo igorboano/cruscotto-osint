@@ -5,7 +5,7 @@
 Una riga per rilevazione, poi un blocco di note:
 
 ```
-=== RILEVAZIONE 2026-12-23 (metodo v7) ===
+=== RILEVAZIONE 2026-12-23 (metodo v8) ===
 
 2026-12-23 | 28 | 40 | 48 | 21 | 48 | 49 | 73 | 54 | 45
 [composito = media semplice canali 1-8 (45,1)]
@@ -14,6 +14,9 @@ Confidenza: c1=ALTA, c2=MEDIA, …
 Tendenza: c1=salita, c2=stabile, …
 Note: fatti principali con etichette; correzioni del revisore; LACUNE: …
 LETTURE DIRETTE: TASS ✅, RIA ❌ (motivo), …
+QUOTA BLOCCHI: c6 occidentale 4/11 (russo 3, ucraino 3, altri 1) | c7 occidentale 5/12 (iraniano 3, israeliano 2, arabo 2) — soglia 50% ✅
+ATTRIBUZIONI SENZA VERSIONE DELLA PARTE ACCUSATA: 1 su 4
+AUDIT SETTIMANALE (solo il giorno previsto): omissioni n, asimmetrie n, notizie mancanti n — esempi
 REVISORE: modello opus | token 206692 | strumenti 26 | durata 82 s | correzioni 8
 ```
 
@@ -37,7 +40,7 @@ Oggetto: `Cruscotto rischio [data]`. Corpo HTML generato da `scripts/email_html.
 {
   "data": "2026-12-23",
   "titolo": "Cruscotto rischio OSINT",
-  "sottotitolo": "Mercoledì 23 dicembre 2026 · metodo v7 · revisore opus",
+  "sottotitolo": "Mercoledì 23 dicembre 2026 · metodo v8 · revisore sonnet",
   "avviso": "",
   "kpi": [
     {"titolo": "Composito", "valore": "45", "sotto": "45,1 · ieri 45,5", "colore": "#257de0"},
@@ -49,8 +52,10 @@ Oggetto: `Cruscotto rischio [data]`. Corpo HTML generato da `scripts/email_html.
   ],
   "composito": {"prec": 45.5, "oggi": 45.1},
   "fragili": ["**Affermazione.** Cosa la regge… Cosa la smentirebbe… Peso…"],
-  "revisore": ["Correzione 1", "Correzione 2"],
+  "revisore": ["Correzione 1", "Versione della parte accusata: …"],
   "voci_dirette": ["TASS (23/12): tesi del giorno…"],
+  "quota": ["QUOTA BLOCCHI: c6 occidentale 4/11 …", "ATTRIBUZIONI SENZA VERSIONE DELLA PARTE ACCUSATA: 1 su 4", "TEST DI SIMMETRIA: 2 etichette corrette"],
+  "audit": [],
   "canali": [
     {"titolo": "1 — Carburante / caro-vita",
      "testo": "Prezzo medio self 1,866 [FATTO]; stima consumatori [DICHIARATO DA Codacons]; cifra X [NON CONFERMATO].",
@@ -60,7 +65,8 @@ Oggetto: `Cruscotto rischio [data]`. Corpo HTML generato da `scripts/email_html.
   "sentinelle": ["**24/12:** …"],
   "checklist": ["c.1 ✅ … ⚠️ …", "FEED RSS: 8/10 …", "LETTURE DIRETTE: …"],
   "stato": ["LOG: confermato", "STORICO: confermato", "RICERCHE COMPLETATE: 33/33",
-            "FEED RSS: 8/10", "LETTURE DIRETTE: 6/8", "FONTI NON RAGGIUNTE: …",
+            "FEED RSS: 16/20", "LETTURE DIRETTE: 8/10", "FONTI NON RAGGIUNTE: …",
+            "ATTRIBUZIONI SENZA VERSIONE DELLA PARTE ACCUSATA: 1 su 4",
             "REVISORE: modello opus · token · strumenti · secondi · correzioni"]
 }
 ```

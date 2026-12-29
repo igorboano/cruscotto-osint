@@ -21,7 +21,10 @@ archivio:
   percorso_locale: ""              # cartella_locale: es. ~/CruscottoOSINT
 
 revisore:
-  modello: "opus"                  # "opus" oppure "sonnet"
+  modello: "sonnet"                # "opus" oppure "sonnet"
+
+audit:
+  giorno: "domenica"               # giorno della verifica settimanale del bias (v8-6b)
 
 grafici:
   canali_sensibili: [7, 8]         # i due canali del grafico mensile

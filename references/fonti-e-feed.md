@@ -22,6 +22,29 @@ Regole:
 - Se lo strumento restituisce una copia salvata, annota l'orario di recupero. Scarta le copie più vecchie di 48 ore.
 - Molti strumenti di lettura accettano solo indirizzi già comparsi nella conversazione: per questo gli indirizzi sono scritti per esteso qui.
 
+## Feed v8-1 — lingue locali delle parti in conflitto
+
+Da leggere con la shell (`curl -sL -m 30 URL`) o, in mancanza, con lo strumento di lettura web. Esito verificato il 28/12/2026 da un ambiente cloud, con i domini consentiti:
+
+| Blocco | Fonte | Feed | Esito al 28/12/2026 |
+|---|---|---|---|
+| Russia locale | Fontanka (San Pietroburgo, russo) | https://www.fontanka.ru/rss-feeds/rss.xml | ✅ |
+| Russia economica | Kommersant (russo) | https://www.kommersant.ru/RSS/news.xml | ✅ |
+| Russia economica | RBC (russo) | https://rssexport.rbc.ru/rbcnews/news/30/full.rss | ✅ |
+| Qatar | Al Jazeera in arabo | https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9 | ✅ |
+| Israele | Ynet (ebraico) | https://www.ynet.co.il/Integration/StoryRss2.xml | ✅ |
+| Iran ufficiale | IRNA | https://www.irna.ir/rss | ❌ il sito non risponde ai collegamenti dall'estero (anche lo strumento web fallisce) |
+| Iran ufficiale | Mehr News | https://www.mehrnews.com/rss | ❌ come IRNA |
+| Libano / asse | Al Mayadeen (arabo) | https://www.almayadeen.net/rss | ❌ controllo anti-bot: non aggirare |
+| Israele | Times of Israel | https://www.timesofisrael.com/feed/ | ❌ controllo anti-bot e robots: non aggirare |
+| Ucraina, opposizione | Strana | https://strana.today/ | ⚠️ sito raggiungibile, feed RSS non trovato |
+
+Per le fonti ❌/⚠️: una sola prova per rilevazione (procedura di riserva: pagina principale → link `rel="alternate" type="application/rss+xml"`), poi dichiararle. Il blocco iraniano resta affidato a PressTV e Tasnim.
+
+Domini da consentire, se l'ambiente li blocca: le impostazioni di rete accettano solo il nome esatto, quindi per ogni sito servono sia la forma senza `www.` sia quella con `www.`: `fontanka.ru`, `www.fontanka.ru`, `kommersant.ru`, `www.kommersant.ru`, `rbc.ru`, `rssexport.rbc.ru`, `irna.ir`, `www.irna.ir`, `mehrnews.com`, `www.mehrnews.com`, `almayadeen.net`, `www.almayadeen.net`, `aljazeera.net`, `www.aljazeera.net`, `ynet.co.il`, `www.ynet.co.il`, `timesofisrael.com`, `www.timesofisrael.com`, `strana.today`. Nell'app Claude li imposta l'utente.
+
+Uso: per i canali di conflitto queste notizie si leggono PRIMA delle ricerche web e servono soprattutto per la versione della parte accusata (v8-5) e per la quota per blocco (v8-3). Traduci i titoli in italiano.
+
 ## Letture dirette (almeno 1 articolo intero, ultime 48 ore)
 
 1. TASS — posizione ufficiale russa
@@ -32,6 +55,7 @@ Regole:
 6. Ukrainska Pravda — critica interna ucraina; se l'articolo intero è rifiutato, usa titoli e orari del feed e dichiara "solo feed"
 7. Asharq Al-Awsat — punto di vista saudita/Golfo
 8. Haaretz — vedi sotto: solo estratti
+9-10. Almeno 2 articoli dai feed v8-1: uno della parte accusata nel canale Russia/Ucraina, uno nel canale Medio Oriente
 
 Per ogni lettura: data, tesi principale, se conferma o contraddice le fonti occidentali sullo stesso elemento.
 
@@ -65,11 +89,14 @@ Regole:
 | Telegram (anteprima web t.me/s/) | restituisce copie vecchie di mesi | non usare per la rilevazione quotidiana |
 | GDELT DOC API | errore 429 (limite per IP, condiviso negli ambienti cloud) | archiviato; riprovare solo da un IP proprio |
 
-Limite da dichiarare: il blocco iraniano resta il più debole (solo PressTV e singoli articoli Tasnim).
+Limite da dichiarare: il blocco iraniano resta il più debole (solo PressTV e Tasnim: IRNA e Mehr non rispondono dall'estero).
 
 ## Riga di checklist
 
 ```
-FEED RSS: [n]/10 con copia recente — [fonte: orario copia, …]
-LETTURE DIRETTE: TASS ✅/❌, RIA ✅/❌, Meduza ✅/❌, PressTV ✅/❌, Tasnim ✅/❌, Ukrainska Pravda ✅/⚠️ solo feed/❌, Asharq Al-Awsat ✅/❌, Haaretz (solo estratti)
+FEED RSS: [n]/20 con copia recente — [fonte: orario copia, …]; domini non consentiti: […]
+LETTURE DIRETTE: TASS ✅/❌, RIA ✅/❌, Meduza ✅/❌, PressTV ✅/❌, Tasnim ✅/❌, Ukrainska Pravda ✅/⚠️ solo feed/❌, Asharq Al-Awsat ✅/❌, Haaretz (solo estratti), v8-1 russo ✅/❌, v8-1 persiano/arabo ✅/❌
+QUOTA BLOCCHI: c6 occidentale n/tot (russo n, ucraino n, altri n) | c7 occidentale n/tot (iraniano n, israeliano n, arabo n, altri n) — soglia 50% ✅/❌
+ATTRIBUZIONI SENZA VERSIONE DELLA PARTE ACCUSATA: n su totale
+TEST DI SIMMETRIA: n etichette corrette
 ```

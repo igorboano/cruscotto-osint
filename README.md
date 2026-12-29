@@ -1,4 +1,6 @@
-# Cruscotto OSINT — metodo v7
+# Cruscotto OSINT — metodo v8
+
+**Versione 2.0.0** (28 dicembre 2026) · novità in [CHANGELOG.md](CHANGELOG.md)
 
 Una skill per Claude che produce un **cruscotto quotidiano del rischio di disordini e conflitti** rilevante per un paese, con verifica multi-fonte per ogni singola affermazione. Il profilo di esempio è l'Italia.
 
@@ -56,8 +58,10 @@ Setup does not need Python. Python 3 with matplotlib is only needed for charts a
 - **Etichette per affermazione**: ogni evento, autore, numero e causa è `FATTO`, `DICHIARATO DA [X]` o `NON CONFERMATO`. Cento articoli che ripetono un comunicato valgono una fonte.
 - **Parte opposta obbligatoria**: nessun punteggio sale senza aver cercato cosa dice l'altra parte.
 - **Le 3 affermazioni più fragili** del giorno, con cosa le reggerebbe e cosa le smentirebbe.
-- **Revisore indipendente**: un secondo agente prova a smontare le affermazioni chiave prima della pubblicazione.
-- **Lettura diretta di fonti non occidentali** (TASS, Meduza, Asharq Al-Awsat, …) via feed RSS, per compensare lo sbilanciamento dei motori di ricerca.
+- **Revisore come avvocato della parte accusata**: un secondo agente cerca, nella lingua della parte accusata, la sua versione di ogni attribuzione (smentite, avvisi dati in anticipo, collaborazione) e segnala dove l'analisi ha preso la cornice di un solo blocco.
+- **Avvisi della parte accusata**: accanto a ogni attribuzione si riporta se l'accusato aveva avvisato o collaborato; un dato letto solo nel titolo di un feed non è mai `FATTO`.
+- **Lettura diretta di fonti non occidentali** (TASS, Meduza, Asharq Al-Awsat, …) e di feed nelle lingue locali delle parti in conflitto (russo, persiano, arabo, ebraico, ucraino), per compensare lo sbilanciamento dei motori di ricerca.
+- **Contro il bias occidentale (v8)**: ordine invertito nella stesura (prima la versione della parte accusata), quota per blocco misurata a ogni rilevazione (oltre il 50% di fonti occidentali un canale di conflitto non può salire), test di simmetria sulle etichette e verifica settimanale delle omissioni. Il bias si riduce e si misura, non si elimina: il report lo dichiara sempre.
 - **Log, storico ed email HTML** con due grafici.
 
 ## Requisiti
@@ -95,7 +99,7 @@ cruscotto-osint/
 ├── SKILL.md                    # istruzioni operative per Claude
 ├── config.example.yaml         # modello di configurazione (senza dati personali)
 ├── references/
-│   ├── metodo.md               # regole v7-1 → v7-6, scala, campane, doppia verifica
+│   ├── metodo.md               # regole v8-1 → v8-6 e v7-1 → v7-6, scala, campane, doppia verifica
 │   ├── profilo-italia.md       # canali, fonti e ricerche per l'Italia (esempio)
 │   ├── fonti-e-feed.md         # feed RSS testati e fonti non leggibili in automatico
 │   ├── setup-guidato.md        # configurazione guidata e riconfigurazione

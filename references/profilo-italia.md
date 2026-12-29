@@ -45,20 +45,22 @@ Parte Italia — stampa schierata, DUE BLOCCHI SPECULARI (pari scetticismo, incr
 
 ## Canale 6 — Russia / fronte ucraino (6 blocchi speculari, tutti obbligatori)
 - A1 Ucraina ufficiale: Ukrinform, Ministero della Difesa UA
-- A2 Dissenso interno ucraino: Ukrainska Pravda, Bihus.Info, blogger militari critici
+- A2 Dissenso interno ucraino: Ukrainska Pravda, Strana, Bihus.Info, blogger militari critici
 - B1 Russia ufficiale: TASS, RIA Novosti, RT/Sputnik, Ministero della Difesa RU
-- B2 Dissenso interno russo: Meduza, Moscow Times, Kommersant/RBC — mai saltare
+- B2 Russia locale e critica: Fontanka, Kommersant, RBC, Meduza, Moscow Times — mai saltare
 - C Osservatori a baricentro occidentale: ISW (think tank USA, non neutrale), Reuters/AP/AFP
 - D Baricentro non occidentale: Al Jazeera, TRT, aggregatori OSINT
 - Antenne deboli: Meduza (economia, emigrazione, repressione); articoli che citano i milblogger russi; blogger militari ucraini critici; segnali diplomatici USA-Russia.
 
 ## Canale 7 — Medio Oriente / Hormuz (4 poli, tutti obbligatori)
 - USA: CENTCOM, Dipartimento di Stato
-- Iran (campana debole): PressTV, Tasnim, Fars (statali); Iran International (opposizione in esilio)
-- Israele: governo/IDF, Times of Israel, Haaretz (critico) — mai saltare
-- Golfo: Al Arabiya, Arab News, Asharq Al-Awsat, agenzia saudita SPA
+- Iran (campana debole): PressTV, Tasnim, IRNA, Mehr, Fars (statali); Iran International (opposizione in esilio)
+- Israele: governo/IDF, Times of Israel, Ynet, Haaretz (critico) — mai saltare
+- Golfo e mondo arabo: Al Arabiya, Arab News, Asharq Al-Awsat, agenzia saudita SPA, Al Jazeera in arabo, Al Mayadeen; houthi: dichiarazioni del portavoce militare (rivendicazioni)
 - Prezzi: Brent/WTI (distinguere chiusura e intraday), EIA, IEA, analisi di settore
 - Antenne deboli: Haaretz (crisi interna israeliana); Iran International (esecuzioni, proteste, economia); tracciamento navale (navi che deviano, trasbordi); episodi asimmetrici.
+
+Per i canali 6 e 7 valgono l'ordine invertito (v8-2), la quota per blocco (v8-3), il test di simmetria (v8-4) e gli avvisi della parte accusata (v8-5).
 
 ## Canale 8 — Energia domestica / gas
 - Detonatore del malcontento DIFFUSO delle famiglie, comprese quelle senza auto.
@@ -81,7 +83,7 @@ Canale 2: (4) fermo autotrasporto protesta camionisti Italia · (5) Coldiretti C
 Canale 3: (7) scioperi manifestazioni Italia settimana · (8) USB Cobas protesta lavoratori base · (9, antenna) proteste locali piazza prefettura (includere la città di interesse da `config.yaml`, se indicata)
 Canale 4: (10) Viminale sbarchi migranti dati · (11, antenna) ONG UNHCR naufragi dispersi Lampedusa
 Canale 5: (12) governo Italia politica cronaca oggi · (13) European Commission EU policy latest · (14, antenna) sondaggi fiducia governo SWG Demopolis
-Canale 6: (15, A1) Ukrinform Ministry of Defence front · (16, A2) Ukrainska Pravda criticism morale · (17, B1) TASS RIA Novosti military operation · (18, B2) Meduza dissent economy emigration · (19, C) ISW Russian offensive campaign assessment · (20, D) Al Jazeera Russia Ukraine latest
-Canale 7: (21, USA) CENTCOM Iran Hormuz · (22, Iran) PressTV IRGC Hormuz · (23, Israele) Haaretz Israel Iran security · (24, Golfo) Al Arabiya Arab News Saudi oil · (25, prezzo) Brent crude price today · (26, antenna) Iran International protests executions · (33, rivendicazioni) Houthi Saree statement claim Saudi Arabia Red Sea latest
+Canale 6: (15, A1) Ukrinform Ministry of Defence front · (16, A2) Ukrainska Pravda criticism morale · (17, B1, in russo) Минобороны СВО ТАСС РИА Новости сегодня · (18, B2) Meduza dissent economy emigration · (19, C) ISW Russian offensive campaign assessment · (20, D) Al Jazeera Russia Ukraine latest
+Canale 7: (21, USA) CENTCOM Iran Hormuz · (22, Iran, in persiano) تنگه هرمز سپاه نیروی دریایی امروز · (23, Israele) Haaretz Israel Iran security · (24, Golfo, in arabo) السعودية الحوثي الخليج النفط اليوم · (25, prezzo) Brent crude price today · (26, antenna) Iran International protests executions · (33, rivendicazioni) Houthi Saree statement claim Saudi Arabia Red Sea latest
 Canale 8: (27) TTF gas price Europe storage · (28) ARERA bollette gas famiglie · (29, antenna) previsioni meteo inverno Europa ECMWF
 Canale 9: (30) ACLED Crisis Group conflict alerts · (31) cyber attack Europe critical infrastructure ENISA CSIRT · (32) China Taiwan India Turkey Black Sea NATO latest

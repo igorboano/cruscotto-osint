@@ -121,6 +121,10 @@ def costruisci(d):
     riga(riquadro("Le 3 affermazioni più fragili", elenco(d.get("fragili", []), True), ROSSO, "#fdecec"), "14px 20px 0")
     rev = d.get("revisore") or ["Il revisore non ha corretto nulla."]
     riga(riquadro("Cosa ha corretto il revisore", elenco(rev, True), BLU, "#e9f2fd"), "12px 20px 0")
+    if d.get("quota"):
+        riga(riquadro("Quota per blocco e simmetria", elenco(d["quota"], True), "#f2a600", "#fdf5dc"), "12px 20px 0")
+    if d.get("audit"):
+        riga(riquadro("Audit settimanale del bias", elenco(d["audit"], True), SCURO, "#eef1f5"), "12px 20px 0")
     if d.get("voci_dirette"):
         riga(sezione("Voci dirette") + elenco(d["voci_dirette"]))
     riga(sezione("Canali") + "".join(canale(c) for c in d.get("canali", [])))
